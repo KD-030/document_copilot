@@ -1,7 +1,5 @@
 # Document Copilot
 
-> **Additional project:** The standalone Laravel + MySQL website builder requested for this workspace lives in [`website-builder/`](website-builder/). Start with its [README](website-builder/README.md), [decisions](website-builder/DECISIONS.md), and [demo recording status](website-builder/DEMO.md). The original Document Copilot app remains under `backend/` and `frontend/`.
-
 An internal AI chatbot that lets analysts query a corpus of documents in plain English and get sourced, citable answers.
 
 ## The client
